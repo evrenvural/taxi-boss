@@ -8,8 +8,8 @@ version and what happened; a screenshot helps.
 ## Common questions
 
 **How do I drive?**
-Put your finger anywhere on the street and pull towards where you want to go. Let go to stop. Stop in the ring beside somebody who
-waves, then follow the line.
+Put your finger anywhere on the street and pull towards where you want to go: a little to go slowly, far to go fast. Let go to stop.
+Stop in the ring beside somebody who waves, then follow the line.
 
 **What happens when the time or the fuel runs out?**
 Nothing that stops you. When the time is up the tip is gone, but the fare is still yours; only Bekir the Kettle walks off without
@@ -59,8 +59,8 @@ sürümünü ve ne olduğunu anlat; bir ekran görüntüsü çok yardımcı olur
 ## Sık sorulanlar
 
 **Taksi nasıl sürülür?**
-Parmağını sokakta herhangi bir yere koy, gitmek istediğin yöne çek. Durmak için parmağını kaldır. El sallayan birinin yanındaki
-halkada dur, sonra çizgiyi takip et.
+Parmağını sokakta herhangi bir yere koy, gitmek istediğin yöne çek: az çekersen yavaş, çok çekersen hızlı gidersin. Durmak için
+parmağını kaldır. El sallayan birinin yanındaki halkada dur, sonra çizgiyi takip et.
 
 **Süre ya da benzin biterse ne olur?**
 Oyun durmaz. Süre bitince bahşiş gider ama ücret yine senindir; yalnız Barut Bekir ödemeden iner. Depo boşalınca taksi yavaş da olsa
